@@ -43,3 +43,28 @@ The argument `appName` is going to be used as the default application name for t
 This command is going to restructure your project to the as follow and will also make all the underlying necessary changes for Laravel to work with the new structure:
 
 ![image](https://user-images.githubusercontent.com/18728972/155228172-d458c837-a52c-4256-b46c-462e9b053bb1.png)
+
+## 3. Configure post install wiring
+
+You are almost there!! Make sure to add the following line of code to your `src/App/Default/Providers/AppServiceProvider.php` in the register mehtod:
+```php
+
+namespace App\Default\Providers;
+
+use Illuminate\Support\ServiceProvider;
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * Register any application services.
+     *
+     * @return void
+     */
+    public function register()
+    {
+        \ModularLaravel\ModularLaravelServiceProvider::postInstallWiring($this->app);
+        
+        ...
+    }
+}
+```

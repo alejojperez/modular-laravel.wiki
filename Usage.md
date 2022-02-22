@@ -4,6 +4,7 @@ modular-laravel:make:app {name?} {--empty}
 ```
 
 Based on Domain-Driven Design, what is an App? An app is basically a way that your users can interact with your product. For example: the administration panel, the console, the client-facing website. All of these are examples of applications. By default each application comes with a default scaffolding of resources that you are most likely to need. Feel free to delete that ones that you don't need or add the ones that might be missing.
+
 ![image](https://user-images.githubusercontent.com/18728972/155230658-7bcbbb73-f0b2-4538-b3d7-65b9eb2f7fd4.png)
 
 

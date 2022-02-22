@@ -5,6 +5,10 @@
 [![GitHub Code Style Action Status](https://img.shields.io/github/workflow/status/alejojperez/modular-laravel/Check%20&%20fix%20styling?label=code%20style)](https://github.com/alejojperez/modular-laravel/actions?query=workflow%3A"Check+%26+fix+styling"+branch%3Amain)
 [![Total Downloads](https://img.shields.io/packagist/dt/alejojperez/modular-laravel.svg?style=flat-square)](https://packagist.org/packages/alejojperez/modular-laravel)
 
+## Purpose
+
+The idea of this package is for you to organize the application in a very opinionated way, capable of scaling and making it easier later down the line to divide the monolith into microservices. The organization is also based on Domain-Driven Design (DDD), where you would have Domain logic completely separated from the Application logic.
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.

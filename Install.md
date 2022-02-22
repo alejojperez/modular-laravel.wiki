@@ -41,4 +41,5 @@ php artisan modular-laravel:install {appName?}
 The argument `appName` is going to be used as the default application name for the original files that come with Laravel. You can think of `appName` as the name that we are going to rename the original `app` folder that comes with Laravel. If you do not provide any value, we are going to use `Default` as the default value.
 
 This command is going to restructure your project to the as follow and will also make all the underlying necessary changes for Laravel to work with the new structure:
+
 ![image](https://user-images.githubusercontent.com/18728972/155228172-d458c837-a52c-4256-b46c-462e9b053bb1.png)

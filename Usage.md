@@ -30,12 +30,12 @@ Based on Domain-Driven Design, what is a Domain? A Domain maps business domain c
 ***
 
 
-## Make Domain Command
+## Wire Command
 ```bash
-modular-laravel:make:domain {name?} {--empty}
+modular-laravel:wire {appName} {arguments*}
 
-#    name: The name of the domain that is going to be created
-# --empty: Whether or not we should create all the default scaffolding of the domain
+#   appName: The name of the app that the command is going to be applied on top off. The name of the app used when calling the make app command. Ex (used on top): Default, ApplicationExample
+# arguments: Whether or not we should create all the default scaffolding of the domain
 ```
 
 Based on Domain-Driven Design, what is a Domain? A Domain maps business domain concepts into specific modules of your system. For example, on an e-commerce website, you might have the following domains: Inventory, Orders, Payments, Shipping, etc... By default, each domain comes with a default scaffolding of resources that you are most likely to need. Feel free to delete the ones that you don't need or add the ones that might be missing.

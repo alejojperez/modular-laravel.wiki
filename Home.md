@@ -7,7 +7,7 @@
 
 ## Purpose
 
-The idea of this package is for you to organize the application in a very opinionated way, capable of scaling and making it easier later down the line to divide the monolith into microservices. The organization is also based on Domain-Driven Design (DDD), where you would have Domain logic completely separated from the Application logic. Head to the [Installation](./installation) and 
+The idea of this package is for you to organize the application in a very opinionated way, capable of scaling and making it easier later down the line to divide the monolith into microservices. The organization is also based on Domain-Driven Design (DDD), where you would have Domain logic completely separated from the Application logic. Head to the [Installation](./install) and [Usage](./usage) pages to view more details.
 
 ## Changelog
 

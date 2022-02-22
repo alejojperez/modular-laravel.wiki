@@ -1,7 +1,12 @@
 ## Make App Command
 ```bash
 modular-laravel:make:app {name?} {--empty}
+
+#    name: The name of the application that is going to be created
+# --empty: Whether or not we should create all the default scaffolding of the application
 ```
+
+
 
 Based on Domain-Driven Design, what is an App? An app is basically a way that your users can interact with your product. For example: the administration panel, the console, the client-facing website. All of these are examples of applications. By default each application comes with a default scaffolding of resources that you are most likely to need. Feel free to delete that ones that you don't need or add the ones that might be missing.
 

@@ -45,4 +45,4 @@ modular-laravel:wire Default make:migration TestMigration
 We make our best effort to test all the commands and to make sure that the package is hundred percent compatible with Laravel, so if you find that something is not quite right, please let us know.
 
 In addition, there are some commands that because of the way that they were built, we can't make them work. The following is a list of those commands (let us know if you find any other):
-* `make:test ExampleTest`: This commands basically hard codes the route of the tests to be on the `base_path()."/tests"`
+* `make:test ExampleTest`: This commands basically hard codes the route of the tests to be on the base path of the application, within the tests folder

@@ -34,8 +34,15 @@ Based on Domain-Driven Design, what is a Domain? A Domain maps business domain c
 ```bash
 modular-laravel:wire {appName} {arguments*}
 
-#   appName: The name of the app that the command is going to be applied on top off. The name of the app used when calling the make app command. Ex (used on top): Default, ApplicationExample
-# arguments: Whether or not we should create all the default scaffolding of the domain
+#   appName: The name of the app that the command is going to be applied on top off. The name of the
+#            app used when calling the make app command. Ex (used on top): Default, ApplicationExample
+# arguments: The original Laravel command that you want to call
+#
+# Example on how to create a migration for the Default app:
+modular-laravel:wire Default make:migration TestMigration
 ```
 
-Based on Domain-Driven Design, what is a Domain? A Domain maps business domain concepts into specific modules of your system. For example, on an e-commerce website, you might have the following domains: Inventory, Orders, Payments, Shipping, etc... By default, each domain comes with a default scaffolding of resources that you are most likely to need. Feel free to delete the ones that you don't need or add the ones that might be missing.
+We make our best effort to test all the commands and to make sure that the package is hundred percent compatible with Laravel, so if you find that something is not quite right, please let us know.
+
+In addition, there are some commands that because of the way that they were built, we can't make them work. The following is a list of those commands (let us know if you find any other):
+* `make:test ExampleTest`: This commands basically hard codes the route of the tests to be on the `base_path()."/tests"`

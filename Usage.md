@@ -39,8 +39,7 @@ modular-laravel:wire {appName} {arguments*}
 # arguments: The original Laravel command that you want to call
 #
 # Example on how to create a migration for the Default app:
-# 
-#     modular-laravel:wire Default make:migration TestMigration
+# modular-laravel:wire Default make:migration TestMigration
 ```
 
 We make our best effort to test all the commands and to make sure that the package is hundred percent compatible with Laravel, so if you find that something is not quite right, please let us know.

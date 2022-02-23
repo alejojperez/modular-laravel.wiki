@@ -1,6 +1,6 @@
 ## Make App Command
 ```bash
-modular-laravel:make:app {name?} {--empty}
+modular-laravel:make:app {name?} {subModule?} {--empty}
 
 #    name: The name of the application that is going to be created
 # --empty: Whether or not we should create all the default scaffolding of the application

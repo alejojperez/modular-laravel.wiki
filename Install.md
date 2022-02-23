@@ -5,7 +5,7 @@ The idea of this package is for you to organize the application in a very opinio
 You can install the package via composer:
 
 ```bash
-composer require alejojperez/modular-laravel
+composer require alejojperez/modular-laravel --dev
 ```
 
 ## WARNING: Before you start

@@ -32,14 +32,26 @@ Based on Domain-Driven Design, what is a Domain? A Domain maps business domain c
 
 ## Wire Command
 ```bash
-modular-laravel:wire {appName} {arguments*}
+modular-laravel:wire-app {appName} {subModule} {arguments*}
 
 #   appName: The name of the app that the command is going to be applied on top off. The name of the
-#            app used when calling the make app command. Ex (used on top): Default, ApplicationExample
+#            app used when calling the make app command.
+# subModule: The submodule of the app the command is going to be applied on top off.
 # arguments: The original Laravel command that you want to call
 #
 # Example on how to create a migration for the Default app:
-# modular-laravel:wire Default make:migration TestMigration
+# modular-laravel:wire-app Default SubModule make:migration TestMigration
+```
+
+```bash
+modular-laravel:wire-domain {domain} {arguments*}
+
+#    domain: The name of the domain that the command is going to be applied on top off. The name of the
+#            domain used when calling the make domain command.
+# arguments: The original Laravel command that you want to call
+#
+# Example on how to create a migration for the Default app:
+# modular-laravel:wire-domain Invoice make:migration TestMigration
 ```
 
 We make our best effort to test all the commands and to make sure that the package is hundred percent compatible with Laravel, so if you find that something is not quite right, please let us know.

@@ -34,7 +34,7 @@ Based on Domain-Driven Design, what is a Domain? A Domain maps business domain c
 
 ## Wire Command
 ```bash
-modular-laravel:wire-app {appName} {subModule} {arguments*}
+modular-laravel:wire:app {appName} {subModule} {arguments*}
 
 #   appName: The name of the app that the command is going to be applied on top off. The name of the
 #            app used when calling the make app command.
@@ -46,7 +46,7 @@ modular-laravel:wire-app {appName} {subModule} {arguments*}
 ```
 
 ```bash
-modular-laravel:wire-domain {domain} {arguments*}
+modular-laravel:wire:domain {domain} {arguments*}
 
 #    domain: The name of the domain that the command is going to be applied on top off. The name of the
 #            domain used when calling the make domain command.

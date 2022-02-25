@@ -42,7 +42,7 @@ modular-laravel:wire:app {appName} {subModule} {arguments*}
 # arguments: The original Laravel command that you want to call
 #
 # Example on how to create a migration for the Default app:
-# modular-laravel:wire-app Default SubModule make:migration TestMigration
+# modular-laravel:wire:app Default SubModule make:migration TestMigration
 ```
 
 ```bash
@@ -53,7 +53,7 @@ modular-laravel:wire:domain {domain} {arguments*}
 # arguments: The original Laravel command that you want to call
 #
 # Example on how to create a migration for the Default app:
-# modular-laravel:wire-domain Invoice make:migration TestMigration
+# modular-laravel:wire:domain Invoice make:migration TestMigration
 ```
 
 We make our best effort to test all the commands and to make sure that the package is hundred percent compatible with Laravel, so if you find that something is not quite right, please let us know.

@@ -1,6 +1,6 @@
 ## Make App Command
 ```bash
-modular-laravel:make:app {name?} {subModule?} {--empty}
+make:app {name?} {subModule?} {--empty}
 
 #    name: The name of the application that is going to be created
 # --empty: Whether or not we should create all the default scaffolding of the application
@@ -18,7 +18,7 @@ Based on Domain-Driven Design, what is an App? An app is basically a way that yo
 
 ## Make Domain Command
 ```bash
-modular-laravel:make:domain {name?} {--empty}
+make:domain {name?} {--empty}
 
 #    name: The name of the domain that is going to be created
 # --empty: Whether or not we should create all the default scaffolding of the domain
@@ -34,7 +34,7 @@ Based on Domain-Driven Design, what is a Domain? A Domain maps business domain c
 
 ## Wire Command
 ```bash
-modular-laravel:wire:app {appName} {subModule} {arguments*}
+wire:app {appName} {subModule} {arguments*}
 
 #   appName: The name of the app that the command is going to be applied on top off. The name of the
 #            app used when calling the make app command.
@@ -42,18 +42,18 @@ modular-laravel:wire:app {appName} {subModule} {arguments*}
 # arguments: The original Laravel command that you want to call
 #
 # Example on how to create a migration for the Default app:
-# modular-laravel:wire:app Default SubModule make:migration TestMigration
+wire:app Default SubModule make:migration TestMigration
 ```
 
 ```bash
-modular-laravel:wire:domain {domain} {arguments*}
+wire:domain {domain} {arguments*}
 
 #    domain: The name of the domain that the command is going to be applied on top off. The name of the
 #            domain used when calling the make domain command.
 # arguments: The original Laravel command that you want to call
 #
 # Example on how to create a migration for the Default app:
-# modular-laravel:wire:domain Invoice make:migration TestMigration
+# wire:domain Invoice make:migration TestMigration
 ```
 
 We make our best effort to test all the commands and to make sure that the package is hundred percent compatible with Laravel, so if you find that something is not quite right, please let us know.

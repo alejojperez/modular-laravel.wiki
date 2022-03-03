@@ -42,7 +42,7 @@ wire:app {appName} {subModule} {arguments*}
 # arguments: The original Laravel command that you want to call
 #
 # Example on how to create a migration for the Default app:
-wire:app Default SubModule make:migration TestMigration
+# wire:app Default SubModule make:migration TestMigration
 ```
 
 ```bash
